@@ -1,0 +1,14 @@
+com\example\task\security\JwtUtil.class
+com\example\task\controller\AuthController.class
+com\example\task\security\JwtAuthFilter.class
+com\example\task\service\UserDetailsServiceImpl.class
+com\example\task\controller\TaskController.class
+com\example\task\config\SecurityConfig.class
+com\example\task\TaskApplication.class
+com\example\task\controller\DemoController.class
+com\example\task\repository\TaskRepository.class
+com\example\task\controller\AuthController$AuthRequest.class
+com\example\task\config\WebConfig.class
+com\example\task\entity\Task.class
+com\example\task\entity\User.class
+com\example\task\repository\UserRepository.class

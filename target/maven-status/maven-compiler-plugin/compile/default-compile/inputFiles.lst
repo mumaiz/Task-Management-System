@@ -1,0 +1,13 @@
+C:\Users\mumaiz\Task Management System\src\main\java\com\example\task\service\UserDetailsServiceImpl.java
+C:\Users\mumaiz\Task Management System\src\main\java\com\example\task\controller\AuthController.java
+C:\Users\mumaiz\Task Management System\src\main\java\com\example\task\repository\TaskRepository.java
+C:\Users\mumaiz\Task Management System\src\main\java\com\example\task\security\JwtUtil.java
+C:\Users\mumaiz\Task Management System\src\main\java\com\example\task\config\WebConfig.java
+C:\Users\mumaiz\Task Management System\src\main\java\com\example\task\entity\User.java
+C:\Users\mumaiz\Task Management System\src\main\java\com\example\task\entity\Task.java
+C:\Users\mumaiz\Task Management System\src\main\java\com\example\task\security\JwtAuthFilter.java
+C:\Users\mumaiz\Task Management System\src\main\java\com\example\task\controller\TaskController.java
+C:\Users\mumaiz\Task Management System\src\main\java\com\example\task\controller\DemoController.java
+C:\Users\mumaiz\Task Management System\src\main\java\com\example\task\TaskApplication.java
+C:\Users\mumaiz\Task Management System\src\main\java\com\example\task\config\SecurityConfig.java
+C:\Users\mumaiz\Task Management System\src\main\java\com\example\task\repository\UserRepository.java
